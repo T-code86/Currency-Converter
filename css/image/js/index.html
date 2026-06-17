@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="display-section">
+            <div class="currency-row active-row" id="source-trigger">
+                <div class="currency-info">
+                    <div class="flag" id="source-flag">🇺🇸</div>
+                    <span class="currency-code" id="source-code">USD</span>
+                </div>
+                <div class="amount" id="source-display">4,000</div>
+            </div>
+            <div class="currency-row" id="target-trigger">
+                <div class="currency-info">
+                    <div class="flag" id="target-flag">🇳🇬</div>
+                    <span class="currency-code" id="target-code">NGN</span>
+                </div>
+                <div class="amount" id="target-display">5,419,080</div>
+            </div>
+        </div>
+        <div class="rate-info">
+            <div class="refresh-btn" id="clear-all">↻</div>
+            <div class="rate-text">
+                <span id="rate-date">08/06/2026</span><br>
+                <span id="rate-conversion">1 USD = 1,355 NGN</span>
+            </div>
+            <div class="info-btn">ⓘ</div>
+        </div>
+        <div class="keypad-grid">
+            <button class="btn action-btn" data-key="C">C</button>
+            <button class="btn action-btn" data-key="back">←</button>
+            <button class="btn action-btn" data-key="swap">⇅</button>
+            <button class="btn op-btn" data-key="/">÷</button>
+
+            <button class="btn num-btn" data-key="7">7</button>
+            <button class="btn num-btn" data-key="8">8</button>
+            <button class="btn num-btn" data-key="9">9</button>
+            <button class="btn op-btn" data-key="*">×</button>
+
+            <button class="btn num-btn" data-key="4">4</button>
+            <button class="btn num-btn" data-key="5">5</button>
+            <button class="btn num-btn" data-key="6">6</button>
+            <button class="btn op-btn" data-key="-">-</button>
+
+            <button class="btn num-btn" data-key="1">1</button>
+            <button class="btn num-btn" data-key="2">2</button>
+            <button class="btn num-btn" data-key="3">3</button>
+            <button class="btn op-btn" data-key="+">+</button>
+
+            <button class="btn num-btn" data-key="0">0</button>
+            <button class="btn num-btn" data-key=".">.</button>
+            <button class="btn num-btn" data-key="%">%</button>
+            <button class="btn equal-btn" data-key="=">=</button>
+        </div>
+
+        <div class="nav-bar">
+            <span>|||</span>
+            <span>⬠</span>
+            <span>⟨</span>
+        </div>
+        <div class="modal-overlay" id="currency-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <span class="back-arrow" id="close-modal">‹</span>
+                    <h2>Currencies</h2>
+                </div>
+                <input type="text" class="search-bar" id="search-input" placeholder="Search">
+                <ul class="currency-list" id="currency-list-container">
+                    </ul>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
